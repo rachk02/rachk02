@@ -69,18 +69,18 @@ text{font-kerning:normal;text-rendering:geometricPrecision}
 <rect class="anim growy" style="animation-delay:0.75s" x="533.0" y="172.6" width="27" height="3.4" rx="2" fill="#12110F"><title>NOV 2026 : 4 contributions</title></rect>
 <text class="value anim fade" style="animation-delay:1.30s" x="546.5" y="164.6" text-anchor="middle">4</text>
 <text class="mono month anim fade" style="animation-delay:0.75s" x="546.5" y="194">NOV</text>
-<rect class="anim growy" style="animation-delay:0.80s" x="582.0" y="169.2" width="27" height="6.8" rx="2" fill="#12110F"><title>DÉC 2026 : 8 contributions</title></rect>
-<text class="value anim fade" style="animation-delay:1.35s" x="595.5" y="161.2" text-anchor="middle">8</text>
+<rect class="anim growy" style="animation-delay:0.80s" x="582.0" y="153.0" width="27" height="23.0" rx="2" fill="#12110F"><title>DÉC 2026 : 27 contributions</title></rect>
+<text class="value anim fade" style="animation-delay:1.35s" x="595.5" y="145.0" text-anchor="middle">27</text>
 <text class="mono month anim fade" style="animation-delay:0.80s" x="595.5" y="194">DÉC</text>
 <line x1="640" y1="58" x2="640" y2="190" stroke="#DFD5C1"/>
 <text class="mono statLabel anim fade" style="animation-delay:0.50s" x="660" y="72">SÉRIE EN COURS</text>
-<text class="statValue anim fade" style="animation-delay:0.60s" x="848" y="72" text-anchor="end">0 j</text>
+<text class="statValue anim fade" style="animation-delay:0.60s" x="848" y="72" text-anchor="end">1 j</text>
 <line x1="660" y1="84" x2="848" y2="84" stroke="#DFD5C1" opacity=".7"/>
 <text class="mono statLabel anim fade" style="animation-delay:0.60s" x="660" y="106">RECORD</text>
 <text class="statValue anim fade" style="animation-delay:0.70s" x="848" y="106" text-anchor="end">3 j</text>
 <line x1="660" y1="118" x2="848" y2="118" stroke="#DFD5C1" opacity=".7"/>
 <text class="mono statLabel anim fade" style="animation-delay:0.70s" x="660" y="140">JOURS ACTIFS</text>
-<text class="statValue anim fade" style="animation-delay:0.80s" x="848" y="140" text-anchor="end">46</text>
+<text class="statValue anim fade" style="animation-delay:0.80s" x="848" y="140" text-anchor="end">47</text>
 <line x1="660" y1="152" x2="848" y2="152" stroke="#DFD5C1" opacity=".7"/>
 <text class="mono statLabel anim fade" style="animation-delay:0.80s" x="660" y="174">PIC</text>
 <text class="statValue anim fade" style="animation-delay:0.90s" x="848" y="174" text-anchor="end">32 / 27 OCT</text>
