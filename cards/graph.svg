@@ -32,7 +32,7 @@ text{font-kerning:normal;text-rendering:geometricPrecision}
 
 <rect x="0" y="0" width="880" height="190" rx="4" fill="#FBF7EF" stroke="#DFD5C1"/>
 <text class="mono label anim fade" style="animation-delay:.05s" x="32" y="34">CONTRIBUTIONS</text>
-<text class="mono meta anim fade" style="animation-delay:.15s" x="848" y="34" text-anchor="end">265 SUR 12 MOIS</text>
+<text class="mono meta anim fade" style="animation-delay:.15s" x="848" y="34" text-anchor="end">410 SUR 12 MOIS</text>
 <text class="mono month anim fade" style="animation-delay:.3s" x="40" y="52">DEC</text>
 <text class="mono month anim fade" style="animation-delay:.3s" x="124" y="52">FEV</text>
 <text class="mono month anim fade" style="animation-delay:.3s" x="180" y="52">MAR</text>
@@ -152,7 +152,7 @@ text{font-kerning:normal;text-rendering:geometricPrecision}
 <rect class="anim fade" style="animation-delay:0.280s" x="236" y="146" width="12" height="12" rx="2" fill="#E8E0CF"><title>2026-04-04 : 0 contribution</title></rect>
 <rect class="anim fade" style="animation-delay:0.280s" x="250" y="62" width="12" height="12" rx="2" fill="#E8E0CF"><title>2026-04-05 : 0 contribution</title></rect>
 <rect class="anim fade" style="animation-delay:0.282s" x="250" y="76" width="12" height="12" rx="2" fill="#E8E0CF"><title>2026-04-06 : 0 contribution</title></rect>
-<rect class="anim fade" style="animation-delay:0.284s" x="250" y="90" width="12" height="12" rx="2" fill="#9AACF8"><title>2026-04-07 : 8 contributions</title></rect>
+<rect class="anim fade" style="animation-delay:0.284s" x="250" y="90" width="12" height="12" rx="2" fill="#C9D3FA"><title>2026-04-07 : 8 contributions</title></rect>
 <rect class="anim fade" style="animation-delay:0.286s" x="250" y="104" width="12" height="12" rx="2" fill="#C9D3FA"><title>2026-04-08 : 2 contributions</title></rect>
 <rect class="anim fade" style="animation-delay:0.288s" x="250" y="118" width="12" height="12" rx="2" fill="#E8E0CF"><title>2026-04-09 : 0 contribution</title></rect>
 <rect class="anim fade" style="animation-delay:0.290s" x="250" y="132" width="12" height="12" rx="2" fill="#C9D3FA"><title>2026-04-10 : 1 contribution</title></rect>
@@ -346,17 +346,17 @@ text{font-kerning:normal;text-rendering:geometricPrecision}
 <rect class="anim fade" style="animation-delay:0.612s" x="628" y="118" width="12" height="12" rx="2" fill="#E8E0CF"><title>2026-10-15 : 0 contribution</title></rect>
 <rect class="anim fade" style="animation-delay:0.614s" x="628" y="132" width="12" height="12" rx="2" fill="#E8E0CF"><title>2026-10-16 : 0 contribution</title></rect>
 <rect class="anim fade" style="animation-delay:0.616s" x="628" y="146" width="12" height="12" rx="2" fill="#E8E0CF"><title>2026-10-17 : 0 contribution</title></rect>
-<rect class="anim fade" style="animation-delay:0.616s" x="642" y="62" width="12" height="12" rx="2" fill="#2B4BF2"><title>2026-10-18 : 21 contributions</title></rect>
-<rect class="anim fade" style="animation-delay:0.618s" x="642" y="76" width="12" height="12" rx="2" fill="#9AACF8"><title>2026-10-19 : 9 contributions</title></rect>
+<rect class="anim fade" style="animation-delay:0.616s" x="642" y="62" width="12" height="12" rx="2" fill="#C9D3FA"><title>2026-10-18 : 21 contributions</title></rect>
+<rect class="anim fade" style="animation-delay:0.618s" x="642" y="76" width="12" height="12" rx="2" fill="#C9D3FA"><title>2026-10-19 : 9 contributions</title></rect>
 <rect class="anim fade" style="animation-delay:0.620s" x="642" y="90" width="12" height="12" rx="2" fill="#C9D3FA"><title>2026-10-20 : 4 contributions</title></rect>
 <rect class="anim fade" style="animation-delay:0.622s" x="642" y="104" width="12" height="12" rx="2" fill="#E8E0CF"><title>2026-10-21 : 0 contribution</title></rect>
-<rect class="anim fade" style="animation-delay:0.624s" x="642" y="118" width="12" height="12" rx="2" fill="#6279F4"><title>2026-10-22 : 15 contributions</title></rect>
-<rect class="anim fade" style="animation-delay:0.626s" x="642" y="132" width="12" height="12" rx="2" fill="#2B4BF2"><title>2026-10-23 : 27 contributions</title></rect>
+<rect class="anim fade" style="animation-delay:0.624s" x="642" y="118" width="12" height="12" rx="2" fill="#C9D3FA"><title>2026-10-22 : 15 contributions</title></rect>
+<rect class="anim fade" style="animation-delay:0.626s" x="642" y="132" width="12" height="12" rx="2" fill="#9AACF8"><title>2026-10-23 : 27 contributions</title></rect>
 <rect class="anim fade" style="animation-delay:0.628s" x="642" y="146" width="12" height="12" rx="2" fill="#E8E0CF"><title>2026-10-24 : 0 contribution</title></rect>
 <rect class="anim fade" style="animation-delay:0.628s" x="656" y="62" width="12" height="12" rx="2" fill="#E8E0CF"><title>2026-10-25 : 0 contribution</title></rect>
 <rect class="anim fade" style="animation-delay:0.630s" x="656" y="76" width="12" height="12" rx="2" fill="#E8E0CF"><title>2026-10-26 : 0 contribution</title></rect>
-<rect class="anim fade" style="animation-delay:0.632s" x="656" y="90" width="12" height="12" rx="2" fill="#2B4BF2"><title>2026-10-27 : 32 contributions</title></rect>
-<rect class="anim fade" style="animation-delay:0.634s" x="656" y="104" width="12" height="12" rx="2" fill="#6279F4"><title>2026-10-28 : 13 contributions</title></rect>
+<rect class="anim fade" style="animation-delay:0.632s" x="656" y="90" width="12" height="12" rx="2" fill="#9AACF8"><title>2026-10-27 : 32 contributions</title></rect>
+<rect class="anim fade" style="animation-delay:0.634s" x="656" y="104" width="12" height="12" rx="2" fill="#C9D3FA"><title>2026-10-28 : 13 contributions</title></rect>
 <rect class="anim fade" style="animation-delay:0.636s" x="656" y="118" width="12" height="12" rx="2" fill="#C9D3FA"><title>2026-10-29 : 1 contribution</title></rect>
 <rect class="anim fade" style="animation-delay:0.638s" x="656" y="132" width="12" height="12" rx="2" fill="#E8E0CF"><title>2026-10-30 : 0 contribution</title></rect>
 <rect class="anim fade" style="animation-delay:0.640s" x="656" y="146" width="12" height="12" rx="2" fill="#E8E0CF"><title>2026-10-31 : 0 contribution</title></rect>
@@ -406,14 +406,15 @@ text{font-kerning:normal;text-rendering:geometricPrecision}
 <rect class="anim fade" style="animation-delay:0.714s" x="754" y="76" width="12" height="12" rx="2" fill="#E8E0CF"><title>2026-12-14 : 0 contribution</title></rect>
 <rect class="anim fade" style="animation-delay:0.716s" x="754" y="90" width="12" height="12" rx="2" fill="#E8E0CF"><title>2026-12-15 : 0 contribution</title></rect>
 <rect class="anim fade" style="animation-delay:0.718s" x="754" y="104" width="12" height="12" rx="2" fill="#E8E0CF"><title>2026-12-16 : 0 contribution</title></rect>
-<rect class="anim fade" style="animation-delay:0.720s" x="754" y="118" width="12" height="12" rx="2" fill="#2B4BF2"><title>2026-12-17 : 25 contributions</title></rect>
+<rect class="anim fade" style="animation-delay:0.720s" x="754" y="118" width="12" height="12" rx="2" fill="#9AACF8"><title>2026-12-17 : 25 contributions</title></rect>
 <rect class="anim fade" style="animation-delay:0.722s" x="754" y="132" width="12" height="12" rx="2" fill="#E8E0CF"><title>2026-12-18 : 0 contribution</title></rect>
 <rect class="anim fade" style="animation-delay:0.724s" x="754" y="146" width="12" height="12" rx="2" fill="#C9D3FA"><title>2026-12-19 : 1 contribution</title></rect>
 <rect class="anim fade" style="animation-delay:0.724s" x="768" y="62" width="12" height="12" rx="2" fill="#E8E0CF"><title>2026-12-20 : 0 contribution</title></rect>
 <rect class="anim fade" style="animation-delay:0.726s" x="768" y="76" width="12" height="12" rx="2" fill="#E8E0CF"><title>2026-12-21 : 0 contribution</title></rect>
-<rect class="anim fade" style="animation-delay:0.728s" x="768" y="90" width="12" height="12" rx="2" fill="#6279F4"><title>2026-12-22 : 16 contributions</title></rect>
-<rect class="anim fade" style="animation-delay:0.730s" x="768" y="104" width="12" height="12" rx="2" fill="#2B4BF2"><title>2026-12-23 : 24 contributions</title></rect>
-<rect class="anim fade" style="animation-delay:0.732s" x="768" y="118" width="12" height="12" rx="2" fill="#C9D3FA"><title>2026-12-24 : 5 contributions</title></rect>
+<rect class="anim fade" style="animation-delay:0.728s" x="768" y="90" width="12" height="12" rx="2" fill="#C9D3FA"><title>2026-12-22 : 16 contributions</title></rect>
+<rect class="anim fade" style="animation-delay:0.730s" x="768" y="104" width="12" height="12" rx="2" fill="#C9D3FA"><title>2026-12-23 : 24 contributions</title></rect>
+<rect class="anim fade" style="animation-delay:0.732s" x="768" y="118" width="12" height="12" rx="2" fill="#2B4BF2"><title>2026-12-24 : 122 contributions</title></rect>
+<rect class="anim fade" style="animation-delay:0.734s" x="768" y="132" width="12" height="12" rx="2" fill="#9AACF8"><title>2026-12-25 : 28 contributions</title></rect>
 <text class="mono meta" x="744" y="178" text-anchor="end">MOINS</text>
 <rect x="754" y="170" width="11" height="11" rx="2" fill="#C9D3FA"/>
 <rect x="768" y="170" width="11" height="11" rx="2" fill="#9AACF8"/>
